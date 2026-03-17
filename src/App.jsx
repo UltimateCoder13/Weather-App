@@ -1,4 +1,5 @@
 import { useEffect } from 'react';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import SearchBar from './components/SearchBar';
 import WeatherCard from './components/WeatherCard';
 import HourlyForecast from './components/HourlyForecast';
@@ -100,6 +101,7 @@ export default function App() {
   return (
     <WeatherProvider>
       <AppContent />
+      <SpeedInsights />
     </WeatherProvider>
   );
 }
